@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Varianta IT-3 – Magazinul Volta</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="box">
+        <h1>Varianta IT-3 · Magazinul Volta ⚡</h1>
+
+        <label for="pret">Prețul produsului, lei</label>
+        <input type="text" id="pret">
+        <p id="err1">Prețul e între 100 și 100000 lei</p>
+
+        <label for="luni">Numărul de luni</label>
+        <input type="text" id="luni">
+        <p id="err2">Între 3 și 36 de luni</p>
+
+        <button id="calc">Calculează</button>
+        <button id="sterge">Șterge</button>
+
+        <div id="rez">
+            <p id="rata"></p>
+            <p id="verdict"></p>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
